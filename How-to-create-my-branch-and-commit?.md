@@ -1,0 +1,1 @@
+See the post for [Github guidance](https://note.sngklab.jp/?p=373).
